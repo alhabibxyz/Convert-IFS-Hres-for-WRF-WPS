@@ -9,9 +9,9 @@ from ftplib import FTP
 # FTP CONFIG
 # =====================================================
 
-FTP_HOST = "10.20.229.17"      # ganti IP / hostname FTP
-FTP_USER = "bmkg"    # ganti username
-FTP_PASS = "bmkg@2025"    # ganti password
+FTP_HOST = "IP"      # ganti IP / hostname FTP
+FTP_USER = "uname"    # ganti username
+FTP_PASS = "pass"    # ganti password
 
 # =====================================================
 # BASE DIRECTORY
